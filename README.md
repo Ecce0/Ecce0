@@ -1,16 +1,23 @@
-## Hi there 👋
+# Business Analyst | Bridging Business & IT | Change Management | Insurance Background
 
-<!--
-**Ecce0/Ecce0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn complex business needs into clear requirements, documented processes, and delivered solutions. With 9 years at Travelers across claims, product development, and software engineering, I bridge the gap between business stakeholders and technical teams.
 
-Here are some ideas to get you started:
+## 💼 What I Do
+- Requirements gathering and user stories with clear acceptance criteria
+- Business process mapping (As-Is / To-Be)
+- Technical documentation, training materials, and knowledge transfer
+- Supporting teams through change and new process adoption
+- Stakeholder communication across technical and non-technical audiences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Project
+**[Trading Business Case Study – Business & IT Analysis](https://github.com/Ecce0/BusinessIT_Analyst_Trading)**
+A case study evaluating a small trading operation as a business, including a Business Case, three-scenario ROI analysis, a "conditional go" recommendation, a phased implementation plan, and a Backtest Results report. In progress: Stakeholder Analysis, process maps, an SOP, and Power BI visuals.
+
+## 🛠️ Tools
+Jira · Confluence · Lucidchart · Power BI · Microsoft Excel · Microsoft Word
+
+## 🏅 Certifications
+CAPM · CSPO · 3× Salesforce Certified · AWS Cloud Practitioner
+
+## 🤝 Connect
+[LinkedIn](https://www.linkedin.com/in/ericacollier)
